@@ -1,0 +1,14 @@
+
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
+
+version: 1
+
+name: linuxian-pc-distro
+description: LinuxianPCDistro - Custom Fedora Atomic KDE desktop.
+
+base-image: ghcr.io/blue-build/base-images/fedora-kinoite
+image-version: latest
+
+modules:
+  - type: signing

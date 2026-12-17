@@ -1,3 +1,25 @@
-.github/
-└── workflows/
-    └── build.yml
+
+name: Build LinuxianPCDistro
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  bluebuild:
+    name: Build LinuxianPCDistro
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Build custom image
+        uses: blue-build/github-action@v1
+        with:
+          recipe: recipes/recipe.yml
+          cosign_private_key: ${{ secrets.COSIGN_PRIVATE_KEY }}
+          registry_token: ${{ github.token }}

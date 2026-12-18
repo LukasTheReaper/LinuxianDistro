@@ -1,4 +1,3 @@
-
 name: Build LinuxianPCDistro
 
 on:
@@ -17,11 +16,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Build custom image
         uses: blue-build/github-action@v1
-           with:
-          recipe: ${{ matrix.recipe }}
+        with:
+          recipe: recipe.yml
           cosign_private_key: ${{ secrets.SIGNING_SECRET }}
           registry_token: ${{ github.token }}
           pr_event_number: ${{ github.event.number }}
-          build_opts: --no-sign

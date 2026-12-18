@@ -10,5 +10,4 @@ description: LinuxianPCDistro - Custom Fedora Atomic KDE desktop.
 base-image: ghcr.io/blue-build/base-images/fedora-kinoite
 image-version: latest
 
-modules:
-  - type: signing
+modules: []

@@ -34,7 +34,7 @@ Nothing is considered production-ready until it has been built and tested.
 
 - Upper development target: 2.5 GB
 
-### LinuxianEnterpriseDistro
+### LinuEnterpriseDistro
 
 - Desktop: GNOME
 
@@ -84,7 +84,7 @@ Nothing is considered production-ready until it has been built and tested.
 
 - [ ] Test on older hardware
 
-### Milestone 4 — LinuxianEnterpriseDistro
+### Milestone 4 — LinuEnterpriseDistro
 
 - [ ] Implement GNOME edition
 

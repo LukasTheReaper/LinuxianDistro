@@ -1,2 +1,3 @@
 # LinuxianDistro
-LinuxianDistro, a project ill work on and expand on. Its me making a distro, based on Fedora Atomic. Untested currently.
+Linuxian Distro is still just a project, it booted in a VM. the easy route was the one i took, as we keep Fedora driver support but just... make our own OS out of it.
+Stage 1: Boot in a VM. complete.
